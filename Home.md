@@ -4,7 +4,7 @@
 A paragraph of your interests in computing and why you enrolled in your course
 ## CO453 Lesson: Thursday 09:00 Dereck
 ## Course Work Assessment Part A
-1. [App01: Distance Converter]()   
+1. [App01: Distance Converter](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps15-Tyronne/wiki/Console-App-1---Distance-Converter)   
 2. [App02: BMI Calculator]()   
 3. [App03: Student Marks]()   
 4. [App04: Social Network]()
