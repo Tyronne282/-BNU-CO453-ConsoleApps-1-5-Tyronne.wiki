@@ -63,8 +63,8 @@ The Application should:
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. One limit is the app closes after one conversion
+2. Add a loop so the app doesn't close after one conversion
+3. The app only works in Visual Studios 
+4. add bootstrap to make the app work on mobile/tablet/desktop 
+5. add more units to the list for example centimeters  
