@@ -1,6 +1,6 @@
 # Wiki Home Page: Tyronne Bradburn ID: 21516494
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
-## Course: BSc Cyber Security
+## Course: BSc Computing
 A paragraph of your interests in computing and why you enrolled in your course
 ## CO453 Lesson: Thursday 09:00 Dereck
 ## Course Work Assessment Part A
