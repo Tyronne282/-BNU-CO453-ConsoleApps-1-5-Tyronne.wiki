@@ -34,7 +34,16 @@ The Application should:
 
 *This was completed in Visual Studio which cannot display the relationships and therefore gets less marks (2) than the same diagram completed in Visual Paradigm.*
 ## Testing: Screen Shots (16 Marks)
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App01%20MilesToFeet.JPG)
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App01%20MilesToFeetTest2.JPG)
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App01%20FeetToMiles.JPG)
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App01%20MilestoMetres.JPG)
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App01%20MetrestoMiles.JPG)
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App01%20FeetToMetres.JPG)
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App01%20MetresToFeet.JPG)
+
+## Testing: Invalid Data 
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App01%20Invaild%20Data%20Test.JPG)
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
@@ -43,25 +52,25 @@ The Application should:
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560  | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | ok |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | ok |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
-| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | ok |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | ok |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 | ok |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 3.28084 | ok |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 6.56168 | ok |
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | Works as expected |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560  | Works as expected |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | Works as expected |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | Works as expected |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | Works as expected |
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 | Works as expected |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | Works as expected |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 | Works as expected |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | Works as expected |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | Works as expected |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 3.28084 | Works as expected |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 6.56168 | Works as expected |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message | shows "return Convert.ToDouble(value);" | add a error message |
-| 02 | Invalid unit | choice = 55 | Error Message | shows "return Convert.ToDouble(value);" | add a error message |
-| 03 | Invalid number | choice = "miles" | Error Message | shows "return Convert.ToDouble(value);" | add a error message |
+| 01 | Invalid distance | miles = 1.0m | Error Message | "Invalid Number" | Works as expected |
+| 02 | Invalid unit | choice = 55 | Error Message | "The number must be between 1 - 3" | Works as expected |
+| 03 | Invalid number | choice = "miles" | Error Message | "Invalid Number" | Works as expected |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. One limit is the app closes after one conversion
