@@ -58,8 +58,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add an advice message on how someone can move from overweight/obese down to the normal range. Also if someone is a bodybuilder is to take the BMI index value with a grain of salt. 
+2. Have a menu selection to pick from Imperial System and Metric System.
+3. Have the results and health message load at the bottom of the same page where you select the different weight systems 
+4. Allow the web app to allow decimal places and people aren't going straight 50kg or 65 kg 
+5. Add in a picture of the BMI chart to visual help people. 
