@@ -60,9 +60,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 01 | Display BAME message | weight = 60kg height = 155cm | BMI = 24 and shows BAME message | works as expected | |
 | 02 | Invalid unit choice | choice = 12 | Error Message | Works as expected | |
 | 03 | Invalid unit choice number | choice = "Imperial" | Error Message | Works as expected | |
-| 04 | Invalid weight | weight = -50 | error message | works as expected | |
-| 05 | Invalid height | height = -100 | error messgae  | works as expected | |
-
+| 04 | Invalid weight | weight = -50kg | error message | works as expected | |
+| 05 | Invalid height | height = -100cm | error messgae  | works as expected | |
+| 06 | Invalid weight | weight = 500kg | error messsage | works as expected | |
+| 07 | invaild height | height = 1000cm | error message | works as expected | |
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2002%20Extra%20Testing.JPG)
 
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App02%20UnitTest.JPG)
