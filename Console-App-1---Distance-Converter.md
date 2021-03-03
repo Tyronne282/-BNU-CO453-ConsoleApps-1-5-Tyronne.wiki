@@ -81,6 +81,6 @@ The Application should:
 *The student should add five limitations or useful extensions that could be added to the application*
 1. One limit is the app closes after one conversion
 2. Add a loop so the app doesn't close after one conversion
-3. The app only works in Visual Studios 
-4. add bootstrap to make the app work on mobile/tablet/desktop 
+3. Add a swap feature so the user can swap in one distance for another without restarting the app
+4. Add in more distances such as Nanometer, Nautical Miles, etc. 
 5. add more units to the list for example centimeters  
