@@ -41,12 +41,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
     
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/BMI%20Imperial%20Console%20App%20Test.JPG)
 
-![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2002%20Extra%20Testing.JPG)
-
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/BMI%20Metric%20Console%20Test.JPG)
 ### Web Screen Shots (12 Marks)
 
-![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/WebApp%20Main%20Page.JPG)   
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/WebApp%20Main%20Page.JPG)
+   
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/WebAppScreenShot%20App02%20Test%20Metric%20Test.JPG)
 
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/WebApp%20HealthMessage.JPG)
@@ -63,6 +62,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 03 | Invalid unit choice number | choice = "Imperial" | Error Message | Works as expected | |
 | 04 | Invalid weight | weight = -50 | error message | works as expected | |
 | 05 | Invalid height | height = -100 | error messgae  | works as expected | |
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2002%20Extra%20Testing.JPG)
 
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App02%20UnitTest.JPG)
 
