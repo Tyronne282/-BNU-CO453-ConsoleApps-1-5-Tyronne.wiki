@@ -64,7 +64,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 05 | Invalid height | height = -100cm | error messgae  | works as expected | |
 | 06 | Invalid weight | weight = 500kg | error messsage | works as expected | |
 | 07 | invaild height | height = 1000cm | error message | works as expected | |
+
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2002%20Extra%20Testing.JPG)
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2002%20extra%20testing%20part%202.JPG)
 
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App02%20UnitTest.JPG)
 
