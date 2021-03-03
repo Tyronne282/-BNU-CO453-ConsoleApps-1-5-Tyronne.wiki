@@ -41,6 +41,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
     
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/BMI%20Imperial%20Console%20App%20Test.JPG)
 
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2002%20Extra%20Testing.JPG)
+
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/BMI%20Metric%20Console%20Test.JPG)
 ### Web Screen Shots (12 Marks)
 
@@ -53,6 +55,14 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
+
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Display BAME message | weight = 60kg height = 155cm | BMI = 24 and shows BAME message | works as expected | |
+| 02 | Invalid unit choice | choice = 12 | Error Message | Works as expected | |
+| 03 | Invalid unit choice number | choice = "Imperial" | Error Message | Works as expected | |
+| 04 | Invalid weight | weight = -50 | error message | works as expected | |
+| 05 | Invalid height | height = -100 | error messgae  | works as expected | |
 
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App02%20UnitTest.JPG)
 
