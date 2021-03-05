@@ -1,7 +1,9 @@
 # Wiki Home Page: Tyronne Bradburn ID: 21516494
-[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
+
 ## Course: BSc Computing
-A paragraph of your interests in computing and why you enrolled in your course
+
+I chose this course because I wanted to learn more about coding and software development and this will help me learn more about them. My interest started when I started to build computers in my spare time and wanted to strengthen the software side of computing so I cam dive into other areas of computing. 
+
 ## CO453 Lesson: Thursday 09:00 Dereck
 ## Course Work Assessment Part A
 1. [App01: Distance Converter](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps15-Tyronne/wiki/Console-App-1---Distance-Converter)   
