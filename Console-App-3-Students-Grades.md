@@ -23,7 +23,15 @@ The first version of this application will allow a tutor to enter a single mark 
 *to be inserted by the student*
 ## Testing
 ### Example Screen Shots (36 Marks)
-*Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2003%20screenshot%20part%201.JPG)
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2003%20screenshot%20part%202.JPG)
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2003%20WebUI%20Part%201.JPG)
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2003%20WebUI%20Part%202.JPG)
+
 ### Results of Unit Testing (44 Marks)
 
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2003%20Unit%20Test.JPG)
