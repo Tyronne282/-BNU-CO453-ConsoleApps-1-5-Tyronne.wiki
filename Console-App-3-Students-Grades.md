@@ -40,6 +40,25 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2003%20Unit%20Test.JPG)
 
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Enter 0 as Tyronne| mark = 0 | Mark for Tyronne = 0 | Works as expected |  |
+| 02 | Enter 50 as Roche | mark = 50 | Mark for Roche = 50 | Works as expected |  |
+| 03 | Enter 100 as Saki | mark = 100 | Mark for Saki = 100 | Works as expected |  |
+| 04 | Invalid Mark (< 0) | mark = -1 | Error Message | Works as expected |  |
+| 05 | Invalid Mark (> 100) | mark = 150| Error Message | Works as expected |  |
+| 06 | Invalid Mark (non-integer) | mark = 90% | Error Message | Works as expected |  |
+| 07 | Add 10 Students | Added using web app | Stored in database | Works as expected |  |
+| 08 | Edit Student | name = Tyronne -> Tyronne Bradurn <br>mark = 50 -> 100 | name = Tyronne Bradburn <br>mark = 75 | Works as expected |  
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2003%20Screenshot%20part%203.JPG)
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2003%20WebUI%20Part%203.1%20.JPG)
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2003%20WebUI%20Part%203.2%20.JPG)
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2003%20WebUI%20Part%203.3%20.JPG)
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
