@@ -49,7 +49,7 @@ The first version of this application will allow a tutor to enter a single mark 
 | 05 | Invalid Mark (> 100) | mark = 150| Error Message | Works as expected |  |
 | 06 | Invalid Mark (non-integer) | mark = 90% | Error Message | Works as expected |  |
 | 07 | Add 10 Students | Added using web app | Stored in database | Works as expected |  |
-| 08 | Edit Student | name = Tyronne -> Tyronne Bradurn <br>mark = 50 -> 100 | name = Tyronne Bradburn <br>mark = 75 | Works as expected |  
+| 08 | Edit Student | name = Tyronne -> Tyronne Bradurn <br>mark = 50 -> 100 | name = Tyronne Bradburn <br>mark = 100| Works as expected |  
 
 ![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2003%20Screenshot%20part%203.JPG)
 
