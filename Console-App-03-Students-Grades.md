@@ -5,7 +5,7 @@ The first version of this application will allow a tutor to enter a single mark 
 1. Output and display an application heading
 2. Input a single mark for each of at least 10 students
 3. Display a list of the students together with their mark and their grade
-3. Calculate and display the mean mark, the minimum mark and the maximum mark
+3. Calculate and display the mean mark, the minimum mark, and the maximum mark
 4. Calculate and display a grade profile (the percentage of students obtaining each grade)     
 5. A Mobile phone version of the App which can save, open and edit the student and their marks  
 
@@ -61,8 +61,8 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Assign a course to each student as students will be on different courses 
+2. Display the grade alongside the mark 
+3. Add the middle/last name column 
+4. Add a piechart for visual representation
+5. Add a drop-down menu to add courses and marks
