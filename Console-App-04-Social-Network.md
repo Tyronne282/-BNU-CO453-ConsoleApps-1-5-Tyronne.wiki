@@ -24,8 +24,37 @@ The user can:-
 
 ## Testing
 ### Screen Shots of Each Feature
-### Black Box Testing
-*to be inserted by the student*
+
+**Add a message Post to the list of posts.**
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2004%20Test%2001.JPG)
+
+**Add a photo or image Post to the list of posts.**
+
+**Display all the posts with their comments and likes**
+
+**Add comments to a particular post.**
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2004%20Test%2002%20and%2003%20and%2007.JPG)
+
+**Display all the posts for a date/time period**
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2004%20Test%2004.JPG)
+
+**Display all the posts of a particular author**
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2004%20Test%2005.JPG)
+
+**Remove a particular post.**
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2004%20Test%2006%20Part%201.JPG)
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2004%20Test%2006%20Part%202.JPG)
+
+**Like and unlike a particular post**
+
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2004%20Test%2002%20and%2003%20and%2007.JPG)
+![](https://github.com/Tyronne282/-BNU-CO453-ConsoleApps-1-5-Tyronne/blob/master/ConsoleAppProject/Images/App%2004%20Test%2008.JPG)
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
