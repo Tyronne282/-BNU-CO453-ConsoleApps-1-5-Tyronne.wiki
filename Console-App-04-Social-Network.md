@@ -57,8 +57,8 @@ The user can:-
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extra search filters for example search comments with a keyword.
+2. Upload feature to allow users to upload files instead of typing out the file name.
+3. Implement a Share button where they share a news article from a different website.
+4. Implement a Video section of the network. 
+5. Implement a login system as you dont need to type out your username on each post.
